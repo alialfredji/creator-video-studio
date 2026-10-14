@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "example": true,
+  "id": "workflow-film",
+  "title": "Scattered to system — cinematic workflow film",
+  "mode": "modern-builder",
+  "format": "wide",
+  "composition": "ScatteredToSystem"
+}

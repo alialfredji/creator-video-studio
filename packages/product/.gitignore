@@ -1,0 +1,15 @@
+node_modules/
+out/
+build/
+# Real post media pulled from production content memory (scripts/pull-assets.mjs)
+public/posts/
+
+# Music beds: kept out of git for size (an 18 MB WAV). Recreate from the source MP3 (HANDOFF.md, "The short reel with music").
+public/music/
+whisper.cpp/
+takes/
+public/takes/
+.venv-dfn/
+
+# Generated stills for the tribute ad (Higgsfield Cinema Studio Image 2.5; job ids in src/films/tribute/stills.ts)
+public/tribute/

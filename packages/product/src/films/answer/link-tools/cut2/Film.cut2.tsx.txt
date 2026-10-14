@@ -1,0 +1,60 @@
+import React from 'react';
+import { AbsoluteFill } from 'remotion';
+import { Backdrop } from '../../../Backdrop';
+import { SceneTrack, type TrackScene } from '../../../lib/SceneTrack';
+import { PLAN } from './data';
+import { Hook, LEN as HOOK } from './Hook';
+import { OpensApp, LEN as OPENS } from './OpensApp';
+import { DeadEnd, LEN as DEAD } from './DeadEnd';
+import { Generator, LEN as GEN } from './Generator';
+import { Replace, LEN as REPLACE } from './Replace';
+import { Devices, LEN as DEVICES } from './Devices';
+import { Targets, LEN as TARGETS } from './Targets';
+import { Free, LEN as FREE } from './Free';
+import { Tracked, LEN as TRACKED } from './Tracked';
+import { Close, LEN as CLOSE } from './Close';
+
+/**
+ * Answer-LinkTools, cut 2 (MS-881): ten scene files built by ten agents from BRIEF.md, played back
+ * to back with hard cuts on the house ground. Each scene owns its length (its exported LEN); the
+ * order is PLAN in data.ts. No film-level signature: the scenes use the whole safe area for their
+ * own type (cut 1's small "Mysocial" overlay collided with every headline on the first assembly
+ * sheet), the mark is on the Smart Link pill in OpensApp from 2.4 s, and the end card locks it.
+ */
+const SCENES: Array<{ scene: (typeof PLAN)[number]['scene']; component: React.FC; frames: number }> = [
+  { scene: 'Hook', component: Hook, frames: HOOK },
+  { scene: 'OpensApp', component: OpensApp, frames: OPENS },
+  { scene: 'DeadEnd', component: DeadEnd, frames: DEAD },
+  { scene: 'Generator', component: Generator, frames: GEN },
+  { scene: 'Replace', component: Replace, frames: REPLACE },
+  { scene: 'Devices', component: Devices, frames: DEVICES },
+  { scene: 'Targets', component: Targets, frames: TARGETS },
+  { scene: 'Free', component: Free, frames: FREE },
+  { scene: 'Tracked', component: Tracked, frames: TRACKED },
+  { scene: 'Close', component: Close, frames: CLOSE },
+];
+
+for (const p of PLAN) {
+  const s = SCENES.find((x) => x.scene === p.scene);
+  if (!s) throw new Error(`Film.tsx: PLAN names ${p.scene} but no scene is wired for it`);
+  if (s.frames !== p.len) throw new Error(`Film.tsx: ${p.scene} exports LEN ${s.frames}, PLAN says ${p.len}: align data.ts or the scene`);
+}
+
+const ORDERED = PLAN.map((p) => SCENES.find((x) => x.scene === p.scene)!);
+/** Frame at which a scene starts: for stills, chapter notes and a later voice alignment. */
+export const startOf = (name: string) => ORDERED.slice(0, ORDERED.findIndex((x) => x.scene === name)).reduce((s, x) => s + x.frames, 0);
+
+export const LINK_TOOLS_FRAMES = ORDERED.reduce((s, x) => s + x.frames, 0);
+
+export const LinkToolsFilm: React.FC = () => {
+  const scenes = React.useMemo<TrackScene[]>(
+    () => ORDERED.map((x, i) => ({ id: `${i}-${x.scene}`, name: `${i} ${x.scene}`, component: x.component, frames: x.frames })),
+    [],
+  );
+  return (
+    <AbsoluteFill>
+      <Backdrop />
+      <SceneTrack scenes={scenes} />
+    </AbsoluteFill>
+  );
+};

@@ -1,0 +1,55 @@
+{
+  "name": "remotion-graphic-studio",
+  "version": "1.0.0",
+  "description": "A reusable cinematic Remotion studio with a 30 second scattered-work explainer",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alialfredji/modern-builder-video-studio.git"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "@remotion/cli": "4.0.535",
+    "@remotion/bundler": "4.0.535",
+    "@remotion/renderer": "4.0.535",
+    "@remotion/fonts": "4.0.535",
+    "@remotion/media": "4.0.535",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.535"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.535",
+    "@types/react": "19.2.7",
+    "@types/node": "24.10.1",
+    "@types/web": "0.0.166",
+    "eslint": "9.39.5",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dev": "remotion studio src/index.ts --port=3210",
+    "audio": "node scripts/audio.mjs",
+    "styles:audio": "node scripts/prepare-music.mjs",
+    "styles:music": "node scripts/prepare-music.mjs && node scripts/replace-portrait-audio.mjs",
+    "avatar:preview": "remotion render src/index.ts AvatarActions out/styles/avatar-actions.mp4 --codec=h264 --concurrency=4",
+    "avatar:still": "remotion still src/index.ts AvatarActions out/styles/avatar-rig-review.png --frame=29",
+    "render:styles": "node scripts/render-styles.mjs final",
+    "styles:preview": "node scripts/render-styles.mjs preview",
+    "styles:stills": "node scripts/render-styles.mjs stills",
+    "styles:verify": "node scripts/verify-styles.mjs",
+    "render": "node scripts/render.mjs final",
+    "preview": "node scripts/render.mjs preview",
+    "stills": "node scripts/render.mjs stills",
+    "check": "tsc --noEmit && node --test tests/*.test.mjs",
+    "verify": "node scripts/verify.mjs",
+    "format": "prettier --write src scripts tests docs AGENTS.md README.md",
+    "build": "remotion bundle",
+    "upgrade": "remotion upgrade",
+    "lint": "eslint src && tsc"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

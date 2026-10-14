@@ -1,0 +1,1579 @@
+{
+  "slug": "brand-deal",
+  "source": "takes/brand-deal/source.mp4",
+  "original": "original.mp4",
+  "ingested": "2026-10-10",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "durationMs": 45300,
+  "loudness": {
+    "inputLufs": -16.98,
+    "inputTruePeak": -0.42,
+    "targetLufs": -16
+  },
+  "silences": [],
+  "faces": [
+    {
+      "ms": 0,
+      "face": {
+        "x": 352,
+        "y": 664,
+        "w": 428,
+        "h": 428
+      }
+    },
+    {
+      "ms": 500,
+      "face": {
+        "x": 338,
+        "y": 638,
+        "w": 446,
+        "h": 446
+      }
+    },
+    {
+      "ms": 1000,
+      "face": {
+        "x": 348,
+        "y": 614,
+        "w": 444,
+        "h": 444
+      }
+    },
+    {
+      "ms": 1500,
+      "face": {
+        "x": 382,
+        "y": 632,
+        "w": 424,
+        "h": 424
+      }
+    },
+    {
+      "ms": 2000,
+      "face": {
+        "x": 312,
+        "y": 654,
+        "w": 452,
+        "h": 452
+      }
+    },
+    {
+      "ms": 2500,
+      "face": {
+        "x": 420,
+        "y": 614,
+        "w": 394,
+        "h": 394
+      }
+    },
+    {
+      "ms": 3000,
+      "face": {
+        "x": 344,
+        "y": 614,
+        "w": 486,
+        "h": 486
+      }
+    },
+    {
+      "ms": 3500,
+      "face": {
+        "x": 210,
+        "y": 668,
+        "w": 500,
+        "h": 500
+      }
+    },
+    {
+      "ms": 4000,
+      "face": {
+        "x": 280,
+        "y": 636,
+        "w": 480,
+        "h": 480
+      }
+    },
+    {
+      "ms": 4500,
+      "face": {
+        "x": 284,
+        "y": 640,
+        "w": 496,
+        "h": 496
+      }
+    },
+    {
+      "ms": 5000,
+      "face": {
+        "x": 294,
+        "y": 716,
+        "w": 440,
+        "h": 440
+      }
+    },
+    {
+      "ms": 5500,
+      "face": {
+        "x": 238,
+        "y": 634,
+        "w": 440,
+        "h": 440
+      }
+    },
+    {
+      "ms": 6000,
+      "face": {
+        "x": 276,
+        "y": 580,
+        "w": 400,
+        "h": 400
+      }
+    },
+    {
+      "ms": 6500,
+      "face": {
+        "x": 324,
+        "y": 594,
+        "w": 412,
+        "h": 412
+      }
+    },
+    {
+      "ms": 7000,
+      "face": {
+        "x": 334,
+        "y": 636,
+        "w": 466,
+        "h": 466
+      }
+    },
+    {
+      "ms": 7500,
+      "face": {
+        "x": 324,
+        "y": 712,
+        "w": 482,
+        "h": 482
+      }
+    },
+    {
+      "ms": 8000,
+      "face": {
+        "x": 320,
+        "y": 688,
+        "w": 496,
+        "h": 496
+      }
+    },
+    {
+      "ms": 8500,
+      "face": {
+        "x": 288,
+        "y": 660,
+        "w": 474,
+        "h": 474
+      }
+    },
+    {
+      "ms": 9000,
+      "face": {
+        "x": 228,
+        "y": 682,
+        "w": 508,
+        "h": 508
+      }
+    },
+    {
+      "ms": 9500,
+      "face": {
+        "x": 292,
+        "y": 660,
+        "w": 488,
+        "h": 488
+      }
+    },
+    {
+      "ms": 10000,
+      "face": {
+        "x": 298,
+        "y": 718,
+        "w": 460,
+        "h": 460
+      }
+    },
+    {
+      "ms": 10500,
+      "face": {
+        "x": 308,
+        "y": 726,
+        "w": 408,
+        "h": 408
+      }
+    },
+    {
+      "ms": 11000,
+      "face": {
+        "x": 290,
+        "y": 724,
+        "w": 410,
+        "h": 410
+      }
+    },
+    {
+      "ms": 11500,
+      "face": {
+        "x": 286,
+        "y": 696,
+        "w": 420,
+        "h": 420
+      }
+    },
+    {
+      "ms": 12000,
+      "face": {
+        "x": 244,
+        "y": 664,
+        "w": 492,
+        "h": 492
+      }
+    },
+    {
+      "ms": 12500,
+      "face": {
+        "x": 252,
+        "y": 664,
+        "w": 530,
+        "h": 530
+      }
+    },
+    {
+      "ms": 13000,
+      "face": {
+        "x": 234,
+        "y": 662,
+        "w": 484,
+        "h": 484
+      }
+    },
+    {
+      "ms": 13500,
+      "face": {
+        "x": 286,
+        "y": 632,
+        "w": 442,
+        "h": 442
+      }
+    },
+    {
+      "ms": 14000,
+      "face": {
+        "x": 326,
+        "y": 682,
+        "w": 420,
+        "h": 420
+      }
+    },
+    {
+      "ms": 14500,
+      "face": {
+        "x": 312,
+        "y": 656,
+        "w": 436,
+        "h": 436
+      }
+    },
+    {
+      "ms": 15000,
+      "face": {
+        "x": 304,
+        "y": 658,
+        "w": 422,
+        "h": 422
+      }
+    },
+    {
+      "ms": 15500,
+      "face": {
+        "x": 380,
+        "y": 706,
+        "w": 386,
+        "h": 386
+      }
+    },
+    {
+      "ms": 16000,
+      "face": {
+        "x": 302,
+        "y": 704,
+        "w": 428,
+        "h": 428
+      }
+    },
+    {
+      "ms": 16500,
+      "face": {
+        "x": 284,
+        "y": 760,
+        "w": 464,
+        "h": 464
+      }
+    },
+    {
+      "ms": 17000,
+      "face": {
+        "x": 250,
+        "y": 692,
+        "w": 486,
+        "h": 486
+      }
+    },
+    {
+      "ms": 17500,
+      "face": {
+        "x": 250,
+        "y": 690,
+        "w": 448,
+        "h": 448
+      }
+    },
+    {
+      "ms": 18000,
+      "face": {
+        "x": 300,
+        "y": 696,
+        "w": 384,
+        "h": 384
+      }
+    },
+    {
+      "ms": 18500,
+      "face": {
+        "x": 206,
+        "y": 714,
+        "w": 424,
+        "h": 424
+      }
+    },
+    {
+      "ms": 19000,
+      "face": {
+        "x": 214,
+        "y": 686,
+        "w": 438,
+        "h": 438
+      }
+    },
+    {
+      "ms": 19500,
+      "face": {
+        "x": 320,
+        "y": 690,
+        "w": 450,
+        "h": 450
+      }
+    },
+    {
+      "ms": 20000,
+      "face": {
+        "x": 444,
+        "y": 720,
+        "w": 422,
+        "h": 422
+      }
+    },
+    {
+      "ms": 20500,
+      "face": {
+        "x": 384,
+        "y": 718,
+        "w": 438,
+        "h": 438
+      }
+    },
+    {
+      "ms": 21000,
+      "face": {
+        "x": 374,
+        "y": 672,
+        "w": 410,
+        "h": 410
+      }
+    },
+    {
+      "ms": 21500,
+      "face": {
+        "x": 440,
+        "y": 644,
+        "w": 352,
+        "h": 352
+      }
+    },
+    {
+      "ms": 22000,
+      "face": {
+        "x": 462,
+        "y": 650,
+        "w": 328,
+        "h": 328
+      }
+    },
+    {
+      "ms": 22500,
+      "face": {
+        "x": 370,
+        "y": 692,
+        "w": 412,
+        "h": 412
+      }
+    },
+    {
+      "ms": 23000,
+      "face": {
+        "x": 344,
+        "y": 666,
+        "w": 418,
+        "h": 418
+      }
+    },
+    {
+      "ms": 23500,
+      "face": {
+        "x": 320,
+        "y": 702,
+        "w": 488,
+        "h": 488
+      }
+    },
+    {
+      "ms": 24000,
+      "face": {
+        "x": 362,
+        "y": 748,
+        "w": 386,
+        "h": 386
+      }
+    },
+    {
+      "ms": 24500,
+      "face": {
+        "x": 286,
+        "y": 662,
+        "w": 426,
+        "h": 426
+      }
+    },
+    {
+      "ms": 25000,
+      "face": {
+        "x": 448,
+        "y": 778,
+        "w": 304,
+        "h": 304
+      }
+    },
+    {
+      "ms": 25500,
+      "face": {
+        "x": 292,
+        "y": 714,
+        "w": 436,
+        "h": 436
+      }
+    },
+    {
+      "ms": 26000,
+      "face": {
+        "x": 294,
+        "y": 672,
+        "w": 390,
+        "h": 390
+      }
+    },
+    {
+      "ms": 26500,
+      "face": {
+        "x": 320,
+        "y": 744,
+        "w": 502,
+        "h": 502
+      }
+    },
+    {
+      "ms": 27000,
+      "face": {
+        "x": 306,
+        "y": 686,
+        "w": 476,
+        "h": 476
+      }
+    },
+    {
+      "ms": 27500,
+      "face": {
+        "x": 314,
+        "y": 702,
+        "w": 492,
+        "h": 492
+      }
+    },
+    {
+      "ms": 28000,
+      "face": {
+        "x": 284,
+        "y": 704,
+        "w": 492,
+        "h": 492
+      }
+    },
+    {
+      "ms": 28500,
+      "face": {
+        "x": 320,
+        "y": 686,
+        "w": 412,
+        "h": 412
+      }
+    },
+    {
+      "ms": 29000,
+      "face": {
+        "x": 352,
+        "y": 700,
+        "w": 382,
+        "h": 382
+      }
+    },
+    {
+      "ms": 29500,
+      "face": {
+        "x": 396,
+        "y": 678,
+        "w": 406,
+        "h": 406
+      }
+    },
+    {
+      "ms": 30000,
+      "face": {
+        "x": 398,
+        "y": 696,
+        "w": 414,
+        "h": 414
+      }
+    },
+    {
+      "ms": 30500,
+      "face": {
+        "x": 418,
+        "y": 668,
+        "w": 420,
+        "h": 420
+      }
+    },
+    {
+      "ms": 31000,
+      "face": {
+        "x": 352,
+        "y": 634,
+        "w": 500,
+        "h": 500
+      }
+    },
+    {
+      "ms": 31500,
+      "face": {
+        "x": 428,
+        "y": 622,
+        "w": 416,
+        "h": 416
+      }
+    },
+    {
+      "ms": 32000,
+      "face": {
+        "x": 376,
+        "y": 642,
+        "w": 468,
+        "h": 468
+      }
+    },
+    {
+      "ms": 32500,
+      "face": {
+        "x": 364,
+        "y": 614,
+        "w": 444,
+        "h": 444
+      }
+    },
+    {
+      "ms": 33000,
+      "face": {
+        "x": 418,
+        "y": 622,
+        "w": 420,
+        "h": 420
+      }
+    },
+    {
+      "ms": 33500,
+      "face": {
+        "x": 394,
+        "y": 628,
+        "w": 412,
+        "h": 412
+      }
+    },
+    {
+      "ms": 34000,
+      "face": {
+        "x": 334,
+        "y": 642,
+        "w": 388,
+        "h": 388
+      }
+    },
+    {
+      "ms": 34500,
+      "face": {
+        "x": 344,
+        "y": 620,
+        "w": 422,
+        "h": 422
+      }
+    },
+    {
+      "ms": 35000,
+      "face": {
+        "x": 306,
+        "y": 660,
+        "w": 464,
+        "h": 464
+      }
+    },
+    {
+      "ms": 35500,
+      "face": {
+        "x": 276,
+        "y": 638,
+        "w": 426,
+        "h": 426
+      }
+    },
+    {
+      "ms": 36000,
+      "face": {
+        "x": 340,
+        "y": 650,
+        "w": 452,
+        "h": 452
+      }
+    },
+    {
+      "ms": 36500,
+      "face": {
+        "x": 324,
+        "y": 630,
+        "w": 446,
+        "h": 446
+      }
+    },
+    {
+      "ms": 37000,
+      "face": {
+        "x": 284,
+        "y": 644,
+        "w": 464,
+        "h": 464
+      }
+    },
+    {
+      "ms": 37500,
+      "face": {
+        "x": 298,
+        "y": 636,
+        "w": 438,
+        "h": 438
+      }
+    },
+    {
+      "ms": 38000,
+      "face": {
+        "x": 272,
+        "y": 642,
+        "w": 428,
+        "h": 428
+      }
+    },
+    {
+      "ms": 38500,
+      "face": {
+        "x": 226,
+        "y": 662,
+        "w": 528,
+        "h": 528
+      }
+    },
+    {
+      "ms": 39000,
+      "face": {
+        "x": 246,
+        "y": 614,
+        "w": 552,
+        "h": 552
+      }
+    },
+    {
+      "ms": 39500,
+      "face": {
+        "x": 298,
+        "y": 624,
+        "w": 550,
+        "h": 550
+      }
+    },
+    {
+      "ms": 40000,
+      "face": {
+        "x": 318,
+        "y": 658,
+        "w": 526,
+        "h": 526
+      }
+    },
+    {
+      "ms": 40500,
+      "face": {
+        "x": 360,
+        "y": 554,
+        "w": 436,
+        "h": 436
+      }
+    },
+    {
+      "ms": 41000,
+      "face": {
+        "x": 436,
+        "y": 502,
+        "w": 506,
+        "h": 506
+      }
+    },
+    {
+      "ms": 41500,
+      "face": {
+        "x": 332,
+        "y": 560,
+        "w": 568,
+        "h": 568
+      }
+    },
+    {
+      "ms": 42000,
+      "face": {
+        "x": 326,
+        "y": 674,
+        "w": 454,
+        "h": 454
+      }
+    },
+    {
+      "ms": 42500,
+      "face": {
+        "x": 320,
+        "y": 630,
+        "w": 464,
+        "h": 464
+      }
+    },
+    {
+      "ms": 43000,
+      "face": {
+        "x": 422,
+        "y": 690,
+        "w": 422,
+        "h": 422
+      }
+    },
+    {
+      "ms": 43500,
+      "face": {
+        "x": 360,
+        "y": 650,
+        "w": 458,
+        "h": 458
+      }
+    },
+    {
+      "ms": 44000,
+      "face": {
+        "x": 348,
+        "y": 636,
+        "w": 494,
+        "h": 494
+      }
+    },
+    {
+      "ms": 44500,
+      "face": {
+        "x": 386,
+        "y": 622,
+        "w": 496,
+        "h": 496
+      }
+    }
+  ],
+  "captions": [
+    {
+      "text": "If",
+      "startMs": 120,
+      "endMs": 260,
+      "timestampMs": 240,
+      "confidence": 0.825838
+    },
+    {
+      "text": "I",
+      "startMs": 260,
+      "endMs": 300,
+      "timestampMs": 460,
+      "confidence": 0.97319
+    },
+    {
+      "text": "wanted",
+      "startMs": 300,
+      "endMs": 920,
+      "timestampMs": 800,
+      "confidence": 0.993528
+    },
+    {
+      "text": "a",
+      "startMs": 920,
+      "endMs": 1050,
+      "timestampMs": 1100,
+      "confidence": 0.9931
+    },
+    {
+      "text": "brand",
+      "startMs": 1050,
+      "endMs": 1530,
+      "timestampMs": 1320,
+      "confidence": 0.980679
+    },
+    {
+      "text": "deal",
+      "startMs": 1530,
+      "endMs": 1940,
+      "timestampMs": 1620,
+      "confidence": 0.996054
+    },
+    {
+      "text": "this",
+      "startMs": 1940,
+      "endMs": 2350,
+      "timestampMs": 2000,
+      "confidence": 0.983108
+    },
+    {
+      "text": "week,",
+      "startMs": 2350,
+      "endMs": 2900,
+      "timestampMs": 2460,
+      "confidence": 0.994672
+    },
+    {
+      "text": "here",
+      "startMs": 2900,
+      "endMs": 3110,
+      "timestampMs": 3120,
+      "confidence": 0.602431
+    },
+    {
+      "text": "is",
+      "startMs": 3110,
+      "endMs": 3210,
+      "timestampMs": 3300,
+      "confidence": 0.951655
+    },
+    {
+      "text": "where",
+      "startMs": 3210,
+      "endMs": 3480,
+      "timestampMs": 3520,
+      "confidence": 0.991433
+    },
+    {
+      "text": "I",
+      "startMs": 3480,
+      "endMs": 3530,
+      "timestampMs": 3660,
+      "confidence": 0.976429
+    },
+    {
+      "text": "would",
+      "startMs": 3530,
+      "endMs": 3840,
+      "timestampMs": 3880,
+      "confidence": 0.969921
+    },
+    {
+      "text": "start.",
+      "startMs": 3840,
+      "endMs": 4500,
+      "timestampMs": 4320,
+      "confidence": 0.980486
+    },
+    {
+      "text": "I'd",
+      "startMs": 4500,
+      "endMs": 4750,
+      "timestampMs": 4780,
+      "confidence": 0.998159
+    },
+    {
+      "text": "find",
+      "startMs": 4750,
+      "endMs": 5090,
+      "timestampMs": 5260,
+      "confidence": 0.999104
+    },
+    {
+      "text": "brands",
+      "startMs": 5090,
+      "endMs": 5600,
+      "timestampMs": 5680,
+      "confidence": 0.987426
+    },
+    {
+      "text": "that",
+      "startMs": 5600,
+      "endMs": 5930,
+      "timestampMs": 5940,
+      "confidence": 0.993748
+    },
+    {
+      "text": "actually",
+      "startMs": 5930,
+      "endMs": 6640,
+      "timestampMs": 6380,
+      "confidence": 0.993672
+    },
+    {
+      "text": "fit",
+      "startMs": 6640,
+      "endMs": 6950,
+      "timestampMs": 6640,
+      "confidence": 0.988825
+    },
+    {
+      "text": "my",
+      "startMs": 6950,
+      "endMs": 7040,
+      "timestampMs": 6900,
+      "confidence": 0.993036
+    },
+    {
+      "text": "content",
+      "startMs": 7040,
+      "endMs": 7870,
+      "timestampMs": 7400,
+      "confidence": 0.997603
+    },
+    {
+      "text": "and",
+      "startMs": 7870,
+      "endMs": 7940,
+      "timestampMs": 8000,
+      "confidence": 0.872605
+    },
+    {
+      "text": "my",
+      "startMs": 7940,
+      "endMs": 8110,
+      "timestampMs": 8240,
+      "confidence": 0.996858
+    },
+    {
+      "text": "audience.",
+      "startMs": 8110,
+      "endMs": 8840,
+      "timestampMs": 8740,
+      "confidence": 0.987856
+    },
+    {
+      "text": "Then",
+      "startMs": 8840,
+      "endMs": 9160,
+      "timestampMs": 9140,
+      "confidence": 0.979208
+    },
+    {
+      "text": "I'd",
+      "startMs": 9160,
+      "endMs": 9410,
+      "timestampMs": 9260,
+      "confidence": 0.885914
+    },
+    {
+      "text": "find",
+      "startMs": 9410,
+      "endMs": 9820,
+      "timestampMs": 9620,
+      "confidence": 0.99835
+    },
+    {
+      "text": "the",
+      "startMs": 9820,
+      "endMs": 9960,
+      "timestampMs": 9800,
+      "confidence": 0.942029
+    },
+    {
+      "text": "person",
+      "startMs": 9960,
+      "endMs": 10450,
+      "timestampMs": 10320,
+      "confidence": 0.998334
+    },
+    {
+      "text": "responsible",
+      "startMs": 10450,
+      "endMs": 11380,
+      "timestampMs": 11240,
+      "confidence": 0.986728
+    },
+    {
+      "text": "for",
+      "startMs": 11380,
+      "endMs": 12310,
+      "timestampMs": 12020,
+      "confidence": 0.978898
+    },
+    {
+      "text": "influencer",
+      "startMs": 12310,
+      "endMs": 12800,
+      "timestampMs": 12780,
+      "confidence": 0.904227
+    },
+    {
+      "text": "partnerships.",
+      "startMs": 12800,
+      "endMs": 14000,
+      "timestampMs": 13800,
+      "confidence": 0.988561
+    },
+    {
+      "text": "Because",
+      "startMs": 14000,
+      "endMs": 14510,
+      "timestampMs": 14440,
+      "confidence": 0.976362
+    },
+    {
+      "text": "knowing",
+      "startMs": 14510,
+      "endMs": 15010,
+      "timestampMs": 14780,
+      "confidence": 0.983363
+    },
+    {
+      "text": "which",
+      "startMs": 15010,
+      "endMs": 15390,
+      "timestampMs": 15100,
+      "confidence": 0.99365
+    },
+    {
+      "text": "company",
+      "startMs": 15390,
+      "endMs": 15900,
+      "timestampMs": 15480,
+      "confidence": 0.991809
+    },
+    {
+      "text": "to",
+      "startMs": 15900,
+      "endMs": 16040,
+      "timestampMs": 15740,
+      "confidence": 0.998315
+    },
+    {
+      "text": "pitch",
+      "startMs": 16040,
+      "endMs": 16380,
+      "timestampMs": 16020,
+      "confidence": 0.997975
+    },
+    {
+      "text": "to",
+      "startMs": 16380,
+      "endMs": 16650,
+      "timestampMs": 16360,
+      "confidence": 0.991938
+    },
+    {
+      "text": "is",
+      "startMs": 16650,
+      "endMs": 16880,
+      "timestampMs": 16900,
+      "confidence": 0.821455
+    },
+    {
+      "text": "one",
+      "startMs": 16880,
+      "endMs": 17310,
+      "timestampMs": 17220,
+      "confidence": 0.998091
+    },
+    {
+      "text": "thing.",
+      "startMs": 17310,
+      "endMs": 18000,
+      "timestampMs": 17660,
+      "confidence": 0.999047
+    },
+    {
+      "text": "But",
+      "startMs": 18000,
+      "endMs": 18280,
+      "timestampMs": 18300,
+      "confidence": 0.985274
+    },
+    {
+      "text": "knowing",
+      "startMs": 18280,
+      "endMs": 18870,
+      "timestampMs": 18800,
+      "confidence": 0.98459
+    },
+    {
+      "text": "who",
+      "startMs": 18870,
+      "endMs": 19160,
+      "timestampMs": 19080,
+      "confidence": 0.978166
+    },
+    {
+      "text": "to",
+      "startMs": 19160,
+      "endMs": 19330,
+      "timestampMs": 19300,
+      "confidence": 0.997033
+    },
+    {
+      "text": "talk",
+      "startMs": 19330,
+      "endMs": 19650,
+      "timestampMs": 19620,
+      "confidence": 0.998887
+    },
+    {
+      "text": "to",
+      "startMs": 19650,
+      "endMs": 19820,
+      "timestampMs": 20200,
+      "confidence": 0.996424
+    },
+    {
+      "text": "gets",
+      "startMs": 19820,
+      "endMs": 20160,
+      "timestampMs": 20760,
+      "confidence": 0.847985
+    },
+    {
+      "text": "you",
+      "startMs": 20160,
+      "endMs": 20430,
+      "timestampMs": 21000,
+      "confidence": 0.998978
+    },
+    {
+      "text": "somewhere.",
+      "startMs": 20430,
+      "endMs": 21500,
+      "timestampMs": 21420,
+      "confidence": 0.997649
+    },
+    {
+      "text": "With",
+      "startMs": 21500,
+      "endMs": 21800,
+      "timestampMs": 21820,
+      "confidence": 0.992176
+    },
+    {
+      "text": "Mysocial,",
+      "startMs": 21800,
+      "endMs": 22500,
+      "timestampMs": 22140,
+      "confidence": 0.645813
+    },
+    {
+      "text": "you",
+      "startMs": 22500,
+      "endMs": 22820,
+      "timestampMs": 22760,
+      "confidence": 0.986767
+    },
+    {
+      "text": "can",
+      "startMs": 22820,
+      "endMs": 23020,
+      "timestampMs": 23020,
+      "confidence": 0.998312
+    },
+    {
+      "text": "research",
+      "startMs": 23020,
+      "endMs": 23730,
+      "timestampMs": 23500,
+      "confidence": 0.997387
+    },
+    {
+      "text": "relevant",
+      "startMs": 23730,
+      "endMs": 24440,
+      "timestampMs": 24020,
+      "confidence": 0.996903
+    },
+    {
+      "text": "brands,",
+      "startMs": 24440,
+      "endMs": 25210,
+      "timestampMs": 24680,
+      "confidence": 0.99886
+    },
+    {
+      "text": "find",
+      "startMs": 25210,
+      "endMs": 25630,
+      "timestampMs": 25420,
+      "confidence": 0.565649
+    },
+    {
+      "text": "contacts,",
+      "startMs": 25630,
+      "endMs": 26650,
+      "timestampMs": 26160,
+      "confidence": 0.965414
+    },
+    {
+      "text": "and",
+      "startMs": 26650,
+      "endMs": 26850,
+      "timestampMs": 26880,
+      "confidence": 0.729208
+    },
+    {
+      "text": "build",
+      "startMs": 26850,
+      "endMs": 27200,
+      "timestampMs": 27280,
+      "confidence": 0.997113
+    },
+    {
+      "text": "your",
+      "startMs": 27200,
+      "endMs": 27480,
+      "timestampMs": 27660,
+      "confidence": 0.997097
+    },
+    {
+      "text": "shortlist.",
+      "startMs": 27480,
+      "endMs": 28340,
+      "timestampMs": 27880,
+      "confidence": 0.990316
+    },
+    {
+      "text": "Then",
+      "startMs": 28550,
+      "endMs": 28610,
+      "timestampMs": 28700,
+      "confidence": 0.988123
+    },
+    {
+      "text": "you",
+      "startMs": 28610,
+      "endMs": 28810,
+      "timestampMs": 28840,
+      "confidence": 0.951695
+    },
+    {
+      "text": "can",
+      "startMs": 28810,
+      "endMs": 29010,
+      "timestampMs": 29080,
+      "confidence": 0.993638
+    },
+    {
+      "text": "prepare",
+      "startMs": 29010,
+      "endMs": 29490,
+      "timestampMs": 29440,
+      "confidence": 0.968919
+    },
+    {
+      "text": "a",
+      "startMs": 29490,
+      "endMs": 29550,
+      "timestampMs": 29720,
+      "confidence": 0.988436
+    },
+    {
+      "text": "pitch",
+      "startMs": 29550,
+      "endMs": 29950,
+      "timestampMs": 30000,
+      "confidence": 0.995549
+    },
+    {
+      "text": "around",
+      "startMs": 29950,
+      "endMs": 30300,
+      "timestampMs": 30440,
+      "confidence": 0.968503
+    },
+    {
+      "text": "what",
+      "startMs": 30300,
+      "endMs": 30570,
+      "timestampMs": 30700,
+      "confidence": 0.991862
+    },
+    {
+      "text": "you",
+      "startMs": 30570,
+      "endMs": 30770,
+      "timestampMs": 30840,
+      "confidence": 0.991425
+    },
+    {
+      "text": "could",
+      "startMs": 30770,
+      "endMs": 31120,
+      "timestampMs": 31120,
+      "confidence": 0.934
+    },
+    {
+      "text": "actually",
+      "startMs": 31120,
+      "endMs": 31660,
+      "timestampMs": 31660,
+      "confidence": 0.971395
+    },
+    {
+      "text": "create",
+      "startMs": 31660,
+      "endMs": 32070,
+      "timestampMs": 32220,
+      "confidence": 0.995072
+    },
+    {
+      "text": "for",
+      "startMs": 32070,
+      "endMs": 32270,
+      "timestampMs": 32520,
+      "confidence": 0.992441
+    },
+    {
+      "text": "them.",
+      "startMs": 32270,
+      "endMs": 32840,
+      "timestampMs": 32780,
+      "confidence": 0.997725
+    },
+    {
+      "text": "Imagine",
+      "startMs": 32840,
+      "endMs": 33450,
+      "timestampMs": 33420,
+      "confidence": 0.992778
+    },
+    {
+      "text": "reaching",
+      "startMs": 33450,
+      "endMs": 34150,
+      "timestampMs": 33840,
+      "confidence": 0.994484
+    },
+    {
+      "text": "out",
+      "startMs": 34150,
+      "endMs": 34410,
+      "timestampMs": 34140,
+      "confidence": 0.997543
+    },
+    {
+      "text": "with",
+      "startMs": 34410,
+      "endMs": 34760,
+      "timestampMs": 34360,
+      "confidence": 0.991877
+    },
+    {
+      "text": "a",
+      "startMs": 34760,
+      "endMs": 34840,
+      "timestampMs": 34600,
+      "confidence": 0.991442
+    },
+    {
+      "text": "clear",
+      "startMs": 34840,
+      "endMs": 35280,
+      "timestampMs": 34800,
+      "confidence": 0.996025
+    },
+    {
+      "text": "idea,",
+      "startMs": 35280,
+      "endMs": 36000,
+      "timestampMs": 35460,
+      "confidence": 0.997826
+    },
+    {
+      "text": "relevant",
+      "startMs": 36000,
+      "endMs": 36580,
+      "timestampMs": 36500,
+      "confidence": 0.962504
+    },
+    {
+      "text": "audience",
+      "startMs": 36580,
+      "endMs": 37300,
+      "timestampMs": 37100,
+      "confidence": 0.990873
+    },
+    {
+      "text": "insights,",
+      "startMs": 37300,
+      "endMs": 38350,
+      "timestampMs": 37760,
+      "confidence": 0.981234
+    },
+    {
+      "text": "and",
+      "startMs": 38350,
+      "endMs": 38570,
+      "timestampMs": 38540,
+      "confidence": 0.804455
+    },
+    {
+      "text": "a",
+      "startMs": 38570,
+      "endMs": 38670,
+      "timestampMs": 38780,
+      "confidence": 0.954751
+    },
+    {
+      "text": "reason",
+      "startMs": 38670,
+      "endMs": 39340,
+      "timestampMs": 39220,
+      "confidence": 0.98997
+    },
+    {
+      "text": "that",
+      "startMs": 39340,
+      "endMs": 39690,
+      "timestampMs": 39840,
+      "confidence": 0.91956
+    },
+    {
+      "text": "partnership",
+      "startMs": 39690,
+      "endMs": 40670,
+      "timestampMs": 40640,
+      "confidence": 0.982527
+    },
+    {
+      "text": "makes",
+      "startMs": 40670,
+      "endMs": 41130,
+      "timestampMs": 41380,
+      "confidence": 0.964862
+    },
+    {
+      "text": "sense.",
+      "startMs": 41130,
+      "endMs": 41840,
+      "timestampMs": 41800,
+      "confidence": 0.998955
+    },
+    {
+      "text": "That's",
+      "startMs": 41840,
+      "endMs": 42360,
+      "timestampMs": 42320,
+      "confidence": 0.993324
+    },
+    {
+      "text": "how",
+      "startMs": 42360,
+      "endMs": 42510,
+      "timestampMs": 42600,
+      "confidence": 0.996322
+    },
+    {
+      "text": "I'd",
+      "startMs": 42510,
+      "endMs": 42730,
+      "timestampMs": 42780,
+      "confidence": 0.993964
+    },
+    {
+      "text": "start",
+      "startMs": 42730,
+      "endMs": 43110,
+      "timestampMs": 43220,
+      "confidence": 0.994139
+    },
+    {
+      "text": "looking",
+      "startMs": 43110,
+      "endMs": 43640,
+      "timestampMs": 43600,
+      "confidence": 0.992048
+    },
+    {
+      "text": "for",
+      "startMs": 43640,
+      "endMs": 43860,
+      "timestampMs": 43880,
+      "confidence": 0.992597
+    },
+    {
+      "text": "my",
+      "startMs": 43860,
+      "endMs": 44010,
+      "timestampMs": 44080,
+      "confidence": 0.995911
+    },
+    {
+      "text": "next",
+      "startMs": 44010,
+      "endMs": 44310,
+      "timestampMs": 44380,
+      "confidence": 0.997231
+    },
+    {
+      "text": "brand",
+      "startMs": 44310,
+      "endMs": 44690,
+      "timestampMs": 44720,
+      "confidence": 0.991917
+    },
+    {
+      "text": "deal.",
+      "startMs": 44690,
+      "endMs": 45160,
+      "timestampMs": 45060,
+      "confidence": 0.986376
+    }
+  ]
+}

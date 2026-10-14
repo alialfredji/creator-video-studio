@@ -1,0 +1,27 @@
+{
+  "product": {
+    "name": "Your Product",
+    "audience": "Describe your intended customer here",
+    "description": "Describe one useful thing your product does.",
+    "url": "example.com"
+  },
+  "brand": {
+    "background": "#0b0d12",
+    "textColor": "#f7f8fc",
+    "mutedColor": "#c1c7d5",
+    "accent": "#175cff",
+    "fontFamily": "Arial, sans-serif",
+    "logo": null
+  },
+  "video": {
+    "hook": "Show the outcome your customer wants.",
+    "featureHeadline": "One useful feature. Clearly shown.",
+    "featureDescription": "Replace this with your product's real workflow or benefit.",
+    "featureImage": null,
+    "proof": null,
+    "cta": "See how it works",
+    "locale": "en",
+    "direction": "ltr",
+    "secondsPerBeat": 5
+  }
+}

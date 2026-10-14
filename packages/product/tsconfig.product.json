@@ -1,0 +1,4 @@
+{
+  "extends": "./tsconfig.json",
+  "include": ["src/product", "src/studio", "product.config.json", "remotion.config.ts"]
+}

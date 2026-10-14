@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "example": true,
+  "id": "service-introduction",
+  "title": "Service introduction — fictional design practice",
+  "mode": "product",
+  "format": "wide",
+  "config": {
+    "product": {
+      "name": "Clearform — demo",
+      "audience": "Small teams preparing a product launch",
+      "description": "A fictional design practice for early product teams.",
+      "url": "example.com/studio"
+    },
+    "brand": {
+      "background": "#101820",
+      "textColor": "#f7f4ed",
+      "mutedColor": "#bdc8ce",
+      "accent": "#f6b99d",
+      "fontFamily": "Arial, sans-serif",
+      "logo": null
+    },
+    "video": {
+      "hook": "Give your next launch a clear story.",
+      "featureHeadline": "From rough brief to clear direction.",
+      "featureDescription": "Show your real process, deliverables and client fit here.",
+      "featureImage": null,
+      "proof": null,
+      "cta": "Start a conversation",
+      "locale": "en",
+      "direction": "ltr",
+      "secondsPerBeat": 5
+    }
+  }
+}

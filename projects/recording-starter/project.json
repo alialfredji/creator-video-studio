@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "example": true,
+  "id": "recording-starter",
+  "title": "Your recording with captions — footage required",
+  "mode": "talking-head",
+  "format": "vertical",
+  "config": {
+    "product": {
+      "name": "Your series",
+      "audience": "Independent makers organizing their work",
+      "description": "Replace this with the subject of your recording.",
+      "url": "example.com"
+    },
+    "brand": {
+      "background": "#101820",
+      "textColor": "#f7f4ed",
+      "mutedColor": "#bdc8ce",
+      "accent": "#b2ed79",
+      "fontFamily": "Arial, sans-serif",
+      "logo": null
+    },
+    "video": {
+      "hook": "A clearer plan for your week.",
+      "featureHeadline": "Capture. Sort. Choose.",
+      "featureDescription": "Keep ideas together and choose the next useful action.",
+      "featureImage": null,
+      "proof": null,
+      "cta": "Explore the demo",
+      "locale": "en",
+      "direction": "ltr",
+      "secondsPerBeat": 5
+    }
+  },
+  "recording": {
+    "src": "takes/your-recording/source.mp4",
+    "seconds": 15,
+    "objectPosition": "50% 40%",
+    "captions": []
+  }
+}

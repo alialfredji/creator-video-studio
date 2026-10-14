@@ -1,0 +1,12 @@
+node_modules/
+out/
+build/
+.cache/
+.DS_Store
+.env*
+!.env.example
+*.log
+whisper.cpp/
+takes/
+public/takes/
+.venv-dfn/

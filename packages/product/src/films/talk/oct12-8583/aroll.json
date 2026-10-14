@@ -1,0 +1,69 @@
+{
+  "lines": [
+    { "text": "Here is what to say when you reach out to brands.", "pick": 1, "takes": [
+      { "fromMs": 0, "toMs": 3655 },
+      { "fromMs": 4840, "toMs": 8385 },
+      { "fromMs": 8385, "toMs": 11880 }
+    ] },
+    { "text": "Hello!", "pick": null, "takes": [
+      { "fromMs": 11880, "toMs": 13145, "note": "said before \"Hi name\"; dropped unless you keep it" }
+    ] },
+    { "text": "Hi [name],", "pick": 0, "takes": [
+      { "fromMs": 13145, "toMs": 15470 }
+    ] },
+    { "text": "I create content about [topic].", "pick": 0, "pause": 220, "takes": [
+      { "fromMs": 18320, "toMs": 22550 }
+    ] },
+    { "text": "And I have an idea for your product.", "pick": 0, "takes": [
+      { "fromMs": 22620, "toMs": 27385, "note": "pause before \"product\"" }
+    ] },
+    { "text": "I'd love to make a video showing a specific concept.", "pick": 2, "takes": [
+      { "fromMs": 39640, "toMs": 43770 },
+      { "fromMs": 43770, "toMs": 48310 },
+      { "fromMs": 48330, "toMs": 53520 }
+    ] },
+    { "text": "Here is an example of my work.", "pick": 0, "takes": [
+      { "fromMs": 53850, "toMs": 57560 }
+    ] },
+    { "text": "And here is my media kit.", "pick": 0, "takes": [
+      { "fromMs": 57560, "toMs": 60560 }
+    ] },
+    { "text": "Are you currently booking paid creator partnerships?", "pick": 0, "takes": [
+      { "fromMs": 67440, "toMs": 71940 }
+    ] },
+    { "text": "It's short, specific and easy to understand.", "pick": 3, "takes": [
+      { "fromMs": 75225, "toMs": 79185, "note": "without \"It's\"" },
+      { "fromMs": 79185, "toMs": 83065 },
+      { "fromMs": 83065, "toMs": 87140 },
+      { "fromMs": 87140, "toMs": 92240 }
+    ] },
+    { "text": "You're giving them an idea they can actually consider.", "pick": 3, "takes": [
+      { "fromMs": 93230, "toMs": 97340, "note": "says \"they'd\"" },
+      { "fromMs": 101005, "toMs": 104655 },
+      { "fromMs": 104655, "toMs": 108490 },
+      { "fromMs": 108490, "toMs": 112580 }
+    ] },
+    { "text": "And if you're wondering which brands to send it to,", "pick": 1, "takes": [
+      { "fromMs": 115040, "toMs": 119180 },
+      { "fromMs": 120500, "toMs": 124550 }
+    ] },
+    { "text": "that's where Mysocial comes in.", "pick": 2, "takes": [
+      { "fromMs": 125000, "toMs": 128020 },
+      { "fromMs": 128020, "toMs": 130460 },
+      { "fromMs": 130460, "toMs": 133350 }
+    ] },
+    { "text": "You can research relevant brands", "pick": 0, "takes": [
+      { "fromMs": 135000, "toMs": 138970 }
+    ] },
+    { "text": "and create a media kit to show them your content and audience.", "pick": 2, "takes": [
+      { "fromMs": 146240, "toMs": 151790 },
+      { "fromMs": 152110, "toMs": 157755, "note": "says \"and your audience\"" },
+      { "fromMs": 164205, "toMs": 169200 }
+    ] },
+    { "text": "Start through the link in our bio.", "pick": 2, "takes": [
+      { "fromMs": 175900, "toMs": 178640 },
+      { "fromMs": 178640, "toMs": 181455 },
+      { "fromMs": 181455, "toMs": 184500 }
+    ] }
+  ]
+}

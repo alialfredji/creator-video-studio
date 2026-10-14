@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "example": true,
+  "id": "educational-explainer",
+  "title": "Educational explainer — a simple feedback loop",
+  "mode": "explainer",
+  "format": "vertical",
+  "config": {
+    "product": {
+      "name": "Small experiments",
+      "audience": "Independent makers organizing their work",
+      "description": "An educational example about learning from a small test.",
+      "url": "example.com"
+    },
+    "brand": {
+      "background": "#f7f3e8",
+      "textColor": "#1e302e",
+      "mutedColor": "#526b65",
+      "accent": "#b45232",
+      "fontFamily": "Arial, sans-serif",
+      "logo": null
+    },
+    "video": {
+      "hook": "A clearer plan for your week.",
+      "featureHeadline": "Capture. Sort. Choose.",
+      "featureDescription": "Keep ideas together and choose the next useful action.",
+      "featureImage": null,
+      "proof": null,
+      "cta": "Explore the demo",
+      "locale": "en",
+      "direction": "ltr",
+      "secondsPerBeat": 5
+    }
+  },
+  "scenes": [
+    {
+      "headline": "Start with one question.",
+      "body": "Choose something small enough to test this week.",
+      "seconds": 6
+    },
+    {
+      "headline": "Make the smallest useful test.",
+      "body": "Use a rough example to learn what people understand.",
+      "seconds": 7,
+      "steps": [
+        "Choose a question",
+        "Make an example",
+        "Ask for feedback"
+      ]
+    },
+    {
+      "headline": "Use the answer to improve.",
+      "body": "Keep what helped. Change what confused people. Try again.",
+      "seconds": 6
+    }
+  ]
+}

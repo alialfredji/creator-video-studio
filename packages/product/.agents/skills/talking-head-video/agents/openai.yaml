@@ -1,0 +1,4 @@
+interface:
+  display_name: "Talking Head Video"
+  short_description: "Edit recordings with captions and motion graphics"
+  default_prompt: "Use $talking-head-video to turn my recording into a branded reel."

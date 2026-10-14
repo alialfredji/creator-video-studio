@@ -1,0 +1,26 @@
+{
+  "name": "creator-video-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An agent-friendly video workspace for creators, products, education and marketing.",
+  "license": "UNLICENSED",
+  "engines": {"node": ">=24"},
+  "workspaces": ["packages/product", "packages/modern-builder"],
+  "scripts": {
+    "start": "node scripts/studio.mjs browse",
+    "doctor": "node scripts/studio.mjs doctor",
+    "examples": "node scripts/studio.mjs list",
+    "create": "node scripts/studio.mjs create",
+    "studio": "node scripts/studio.mjs studio",
+    "preview": "node scripts/studio.mjs preview",
+    "render": "node scripts/studio.mjs render",
+    "still": "node scripts/studio.mjs still",
+    "verify": "node scripts/studio.mjs verify",
+    "check": "node --test tests/*.test.mjs && npm run typecheck --workspace packages/product && npm run lint --workspace packages/modern-builder",
+    "setup:modern-builder": "npm run setup --workspace packages/modern-builder",
+    "examples:archive": "npm run dev:examples --workspace packages/product",
+    "ingest": "npm run take --workspace packages/product --",
+    "check:modern-builder": "npm run check --workspace packages/modern-builder",
+    "smoke:recording": "node scripts/smoke-recording.mjs"
+  }
+}

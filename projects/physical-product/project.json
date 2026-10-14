@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "example": true,
+  "id": "physical-product",
+  "title": "Physical product — fictional Everyday Cup demo",
+  "mode": "product",
+  "format": "square",
+  "config": {
+    "product": {
+      "name": "Everyday Cup — demo",
+      "audience": "People who prefer a simple everyday object",
+      "description": "A fictional reusable cup, illustrated for this example.",
+      "url": "example.com/cup"
+    },
+    "brand": {
+      "background": "#f5efe5",
+      "textColor": "#282e2a",
+      "mutedColor": "#5e665e",
+      "accent": "#507466",
+      "fontFamily": "Arial, sans-serif",
+      "logo": null
+    },
+    "video": {
+      "hook": "Make room for a small ritual.",
+      "featureHeadline": "One cup. Your everyday pause.",
+      "featureDescription": "Replace this illustration and copy with your real product.",
+      "featureImage": "products/everyday-cup/cup.svg",
+      "proof": null,
+      "cta": "Meet the demo cup",
+      "locale": "en",
+      "direction": "ltr",
+      "secondsPerBeat": 5
+    }
+  }
+}

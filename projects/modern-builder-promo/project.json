@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "example": true,
+  "id": "modern-builder-promo",
+  "title": "Modern Builder — newsletter promo",
+  "mode": "modern-builder",
+  "format": "vertical",
+  "composition": "BlueFieldNotes",
+  "brandProfile": "modern-builder"
+}

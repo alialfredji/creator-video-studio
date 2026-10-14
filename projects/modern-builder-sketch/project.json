@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "example": true,
+  "id": "modern-builder-sketch",
+  "title": "Modern Builder — blue sketch character explainer",
+  "mode": "modern-builder",
+  "format": "vertical",
+  "composition": "SketchBuild",
+  "brandProfile": "modern-builder"
+}

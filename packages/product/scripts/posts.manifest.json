@@ -1,0 +1,194 @@
+{
+  "note": "Real posts from Mustafa's Mysocial content memory (profile 1) that the launch film shows. Media is pulled read-only from production storage by scripts/pull-assets.mjs into public/posts/ (gitignored); `derive` entries are then cut from those files with ffmpeg. Metrics and analysis live in src/data/memory.ts with their source and date. The LinkedIn \"AI artist\" post is shown as text only: its image is a screenshot of other people's Threads posts. The LinkedIn \"Startup Of The Year\" finalist post (li-finalist) shows Mustafa and his co-founder Ali Alfredji; Mustafa chose it for the film on 2026-09-24.",
+  "profileId": "1",
+  "bucket": "production-media-scraper-bucket",
+  "posts": [
+    {
+      "key": "ig-effort",
+      "vendor": "instagram",
+      "postId": "18266702299306576"
+    },
+    {
+      "key": "ig-grocery",
+      "vendor": "instagram",
+      "postId": "18381278077232219"
+    },
+    {
+      "key": "ig-attachment",
+      "vendor": "instagram",
+      "postId": "18391443496167904"
+    },
+    {
+      "key": "tt-selfcontrol",
+      "vendor": "tiktok",
+      "postId": "7640662762200337686"
+    },
+    {
+      "key": "tt-beautiful",
+      "vendor": "tiktok",
+      "postId": "7681828810316270851"
+    },
+    {
+      "key": "ig-butterflies",
+      "vendor": "instagram",
+      "postId": "18117366157906021"
+    },
+    {
+      "key": "ig-pattern",
+      "vendor": "instagram",
+      "postId": "18117108502897607"
+    },
+    {
+      "key": "ig-cold",
+      "vendor": "instagram",
+      "postId": "18025871003900696"
+    },
+    {
+      "key": "ig-pray",
+      "vendor": "instagram",
+      "postId": "17897581452375116"
+    },
+    {
+      "key": "ig-deepsleep",
+      "vendor": "instagram",
+      "postId": "17893295037406250"
+    },
+    {
+      "key": "ig-rude",
+      "vendor": "instagram",
+      "postId": "18029824376814782"
+    },
+    {
+      "key": "ig-facecard",
+      "vendor": "instagram",
+      "postId": "18104655424933811"
+    },
+    {
+      "key": "ig-empathy",
+      "vendor": "instagram",
+      "postId": "18001508576986500"
+    },
+    {
+      "key": "ig-nervous",
+      "vendor": "instagram",
+      "postId": "17957326623000197"
+    },
+    {
+      "key": "ig-save",
+      "vendor": "instagram",
+      "postId": "17958227586191653"
+    },
+    {
+      "key": "ig-fightback",
+      "vendor": "instagram",
+      "postId": "17961266694078076"
+    },
+    {
+      "key": "ig-jealous",
+      "vendor": "instagram",
+      "postId": "17977575693076793"
+    },
+    {
+      "key": "ig-hardtofool",
+      "vendor": "instagram",
+      "postId": "17870240094587961"
+    },
+    {
+      "key": "ig-secure",
+      "vendor": "instagram",
+      "postId": "18110377055278598"
+    },
+    {
+      "key": "ig-privacy",
+      "vendor": "instagram",
+      "postId": "17954786340016096"
+    },
+    {
+      "key": "threads-effort",
+      "vendor": "threads",
+      "postId": "17924093853184175"
+    },
+    {
+      "key": "threads-database",
+      "vendor": "threads",
+      "postId": "18032818034665664"
+    },
+    {
+      "key": "threads-sharp",
+      "vendor": "threads",
+      "postId": "18133224946638194"
+    },
+    {
+      "key": "tt-rightperson",
+      "vendor": "tiktok",
+      "postId": "7686681585046932758"
+    },
+    {
+      "key": "tt-loneliest",
+      "vendor": "tiktok",
+      "postId": "7688175030483602691"
+    },
+    {
+      "key": "ig-divinely",
+      "vendor": "instagram",
+      "postId": "18006567191953209"
+    },
+    {
+      "key": "li-finalist",
+      "vendor": "linkedin",
+      "postId": "7153450725300174848"
+    }
+  ],
+  "derive": [
+    {
+      "out": "tt-selfcontrol-cover.jpg",
+      "from": "tt-selfcontrol.mp4",
+      "why": "Frame at 20s, on-screen caption 'Being desired and still being selective.' — the TikTok tile's cover.",
+      "ffmpeg": [
+        "-ss",
+        "20",
+        "-frames:v",
+        "1",
+        "-q:v",
+        "2"
+      ]
+    },
+    {
+      "out": "avatar.jpg",
+      "from": "tt-beautiful.jpg",
+      "why": "Face crop of TikTok's own stored cover image for this post — the profile picture in every platform's chrome.",
+      "ffmpeg": [
+        "-vf",
+        "crop=210:210:20:10",
+        "-q:v",
+        "2"
+      ]
+    },
+    {
+      "out": "tt-rightperson-cover.jpg",
+      "from": "tt-rightperson.mp4",
+      "why": "Frame at 0.5s, on-screen caption 'You can't say the wrong thing to the right person.'",
+      "ffmpeg": [
+        "-ss",
+        "0.5",
+        "-frames:v",
+        "1",
+        "-q:v",
+        "2"
+      ]
+    },
+    {
+      "out": "tt-loneliest-cover.jpg",
+      "from": "tt-loneliest.mp4",
+      "why": "Frame at 0.5s, on-screen caption 'The loneliest thing with being multidimensional'",
+      "ffmpeg": [
+        "-ss",
+        "0.5",
+        "-frames:v",
+        "1",
+        "-q:v",
+        "2"
+      ]
+    }
+  ]
+}

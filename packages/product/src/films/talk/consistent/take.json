@@ -1,0 +1,1248 @@
+{
+  "slug": "consistent",
+  "source": "takes/consistent/source.mp4",
+  "enhanced": "takes/consistent/source-enhanced.mp4",
+  "original": "71C3D43F-F259-4657-8834-90794E3A1CF6 2.MP4",
+  "ingested": "2026-10-11",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "durationMs": 32700,
+  "loudness": {
+    "inputLufs": -18.53,
+    "inputTruePeak": -0.66,
+    "targetLufs": -16
+  },
+  "silences": [
+    {
+      "fromMs": 26732,
+      "toMs": 27095
+    }
+  ],
+  "faces": [
+    {
+      "ms": 0,
+      "face": {
+        "x": 256,
+        "y": 682,
+        "w": 456,
+        "h": 456
+      }
+    },
+    {
+      "ms": 500,
+      "face": {
+        "x": 272,
+        "y": 650,
+        "w": 468,
+        "h": 468
+      }
+    },
+    {
+      "ms": 1000,
+      "face": {
+        "x": 262,
+        "y": 660,
+        "w": 460,
+        "h": 460
+      }
+    },
+    {
+      "ms": 1500,
+      "face": {
+        "x": 242,
+        "y": 706,
+        "w": 494,
+        "h": 494
+      }
+    },
+    {
+      "ms": 2000,
+      "face": {
+        "x": 224,
+        "y": 660,
+        "w": 504,
+        "h": 504
+      }
+    },
+    {
+      "ms": 2500,
+      "face": {
+        "x": 214,
+        "y": 632,
+        "w": 500,
+        "h": 500
+      }
+    },
+    {
+      "ms": 3000,
+      "face": {
+        "x": 236,
+        "y": 642,
+        "w": 530,
+        "h": 530
+      }
+    },
+    {
+      "ms": 3500,
+      "face": {
+        "x": 280,
+        "y": 624,
+        "w": 476,
+        "h": 476
+      }
+    },
+    {
+      "ms": 4000,
+      "face": {
+        "x": 304,
+        "y": 634,
+        "w": 474,
+        "h": 474
+      }
+    },
+    {
+      "ms": 4500,
+      "face": {
+        "x": 246,
+        "y": 718,
+        "w": 500,
+        "h": 500
+      }
+    },
+    {
+      "ms": 5000,
+      "face": {
+        "x": 288,
+        "y": 636,
+        "w": 456,
+        "h": 456
+      }
+    },
+    {
+      "ms": 5500,
+      "face": {
+        "x": 310,
+        "y": 816,
+        "w": 500,
+        "h": 500
+      }
+    },
+    {
+      "ms": 6000,
+      "face": {
+        "x": 296,
+        "y": 726,
+        "w": 484,
+        "h": 484
+      }
+    },
+    {
+      "ms": 6500,
+      "face": {
+        "x": 294,
+        "y": 732,
+        "w": 468,
+        "h": 468
+      }
+    },
+    {
+      "ms": 7000,
+      "face": {
+        "x": 266,
+        "y": 774,
+        "w": 486,
+        "h": 486
+      }
+    },
+    {
+      "ms": 7500,
+      "face": {
+        "x": 266,
+        "y": 728,
+        "w": 454,
+        "h": 454
+      }
+    },
+    {
+      "ms": 8000,
+      "face": {
+        "x": 258,
+        "y": 778,
+        "w": 492,
+        "h": 492
+      }
+    },
+    {
+      "ms": 8500,
+      "face": {
+        "x": 278,
+        "y": 720,
+        "w": 476,
+        "h": 476
+      }
+    },
+    {
+      "ms": 9000,
+      "face": {
+        "x": 174,
+        "y": 822,
+        "w": 494,
+        "h": 494
+      }
+    },
+    {
+      "ms": 9500,
+      "face": {
+        "x": 244,
+        "y": 788,
+        "w": 514,
+        "h": 514
+      }
+    },
+    {
+      "ms": 10000,
+      "face": {
+        "x": 334,
+        "y": 732,
+        "w": 446,
+        "h": 446
+      }
+    },
+    {
+      "ms": 10500,
+      "face": {
+        "x": 254,
+        "y": 870,
+        "w": 382,
+        "h": 382
+      }
+    },
+    {
+      "ms": 11000,
+      "face": {
+        "x": 302,
+        "y": 752,
+        "w": 478,
+        "h": 478
+      }
+    },
+    {
+      "ms": 11500,
+      "face": {
+        "x": 372,
+        "y": 744,
+        "w": 434,
+        "h": 434
+      }
+    },
+    {
+      "ms": 12000,
+      "face": {
+        "x": 312,
+        "y": 782,
+        "w": 478,
+        "h": 478
+      }
+    },
+    {
+      "ms": 12500,
+      "face": {
+        "x": 290,
+        "y": 794,
+        "w": 500,
+        "h": 500
+      }
+    },
+    {
+      "ms": 13000,
+      "face": {
+        "x": 262,
+        "y": 770,
+        "w": 504,
+        "h": 504
+      }
+    },
+    {
+      "ms": 13500,
+      "face": {
+        "x": 286,
+        "y": 726,
+        "w": 506,
+        "h": 506
+      }
+    },
+    {
+      "ms": 14000,
+      "face": {
+        "x": 242,
+        "y": 712,
+        "w": 516,
+        "h": 516
+      }
+    },
+    {
+      "ms": 14500,
+      "face": {
+        "x": 268,
+        "y": 680,
+        "w": 500,
+        "h": 500
+      }
+    },
+    {
+      "ms": 15000,
+      "face": {
+        "x": 296,
+        "y": 622,
+        "w": 444,
+        "h": 444
+      }
+    },
+    {
+      "ms": 15500,
+      "face": {
+        "x": 328,
+        "y": 624,
+        "w": 460,
+        "h": 460
+      }
+    },
+    {
+      "ms": 16000,
+      "face": {
+        "x": 286,
+        "y": 684,
+        "w": 492,
+        "h": 492
+      }
+    },
+    {
+      "ms": 16500,
+      "face": {
+        "x": 266,
+        "y": 668,
+        "w": 478,
+        "h": 478
+      }
+    },
+    {
+      "ms": 17000,
+      "face": {
+        "x": 228,
+        "y": 674,
+        "w": 480,
+        "h": 480
+      }
+    },
+    {
+      "ms": 17500,
+      "face": {
+        "x": 268,
+        "y": 662,
+        "w": 476,
+        "h": 476
+      }
+    },
+    {
+      "ms": 18000,
+      "face": {
+        "x": 244,
+        "y": 696,
+        "w": 530,
+        "h": 530
+      }
+    },
+    {
+      "ms": 18500,
+      "face": {
+        "x": 252,
+        "y": 686,
+        "w": 486,
+        "h": 486
+      }
+    },
+    {
+      "ms": 19000,
+      "face": {
+        "x": 200,
+        "y": 732,
+        "w": 512,
+        "h": 512
+      }
+    },
+    {
+      "ms": 19500,
+      "face": {
+        "x": 258,
+        "y": 676,
+        "w": 498,
+        "h": 498
+      }
+    },
+    {
+      "ms": 20000,
+      "face": {
+        "x": 250,
+        "y": 716,
+        "w": 500,
+        "h": 500
+      }
+    },
+    {
+      "ms": 20500,
+      "face": {
+        "x": 256,
+        "y": 666,
+        "w": 500,
+        "h": 500
+      }
+    },
+    {
+      "ms": 21000,
+      "face": {
+        "x": 278,
+        "y": 664,
+        "w": 498,
+        "h": 498
+      }
+    },
+    {
+      "ms": 21500,
+      "face": {
+        "x": 222,
+        "y": 712,
+        "w": 520,
+        "h": 520
+      }
+    },
+    {
+      "ms": 22000,
+      "face": {
+        "x": 230,
+        "y": 730,
+        "w": 512,
+        "h": 512
+      }
+    },
+    {
+      "ms": 22500,
+      "face": {
+        "x": 292,
+        "y": 642,
+        "w": 460,
+        "h": 460
+      }
+    },
+    {
+      "ms": 23000,
+      "face": {
+        "x": 278,
+        "y": 640,
+        "w": 486,
+        "h": 486
+      }
+    },
+    {
+      "ms": 23500,
+      "face": {
+        "x": 236,
+        "y": 664,
+        "w": 520,
+        "h": 520
+      }
+    },
+    {
+      "ms": 24000,
+      "face": {
+        "x": 252,
+        "y": 684,
+        "w": 518,
+        "h": 518
+      }
+    },
+    {
+      "ms": 24500,
+      "face": {
+        "x": 298,
+        "y": 770,
+        "w": 430,
+        "h": 430
+      }
+    },
+    {
+      "ms": 25000,
+      "face": {
+        "x": 296,
+        "y": 744,
+        "w": 448,
+        "h": 448
+      }
+    },
+    {
+      "ms": 25500,
+      "face": {
+        "x": 238,
+        "y": 752,
+        "w": 498,
+        "h": 498
+      }
+    },
+    {
+      "ms": 26000,
+      "face": {
+        "x": 250,
+        "y": 752,
+        "w": 500,
+        "h": 500
+      }
+    },
+    {
+      "ms": 26500,
+      "face": {
+        "x": 264,
+        "y": 720,
+        "w": 488,
+        "h": 488
+      }
+    },
+    {
+      "ms": 27000,
+      "face": {
+        "x": 230,
+        "y": 756,
+        "w": 488,
+        "h": 488
+      }
+    },
+    {
+      "ms": 27500,
+      "face": {
+        "x": 230,
+        "y": 720,
+        "w": 508,
+        "h": 508
+      }
+    },
+    {
+      "ms": 28000,
+      "face": {
+        "x": 260,
+        "y": 696,
+        "w": 480,
+        "h": 480
+      }
+    },
+    {
+      "ms": 28500,
+      "face": {
+        "x": 280,
+        "y": 688,
+        "w": 478,
+        "h": 478
+      }
+    },
+    {
+      "ms": 29000,
+      "face": {
+        "x": 276,
+        "y": 686,
+        "w": 512,
+        "h": 512
+      }
+    },
+    {
+      "ms": 29500,
+      "face": {
+        "x": 222,
+        "y": 692,
+        "w": 536,
+        "h": 536
+      }
+    },
+    {
+      "ms": 30000,
+      "face": {
+        "x": 264,
+        "y": 670,
+        "w": 520,
+        "h": 520
+      }
+    },
+    {
+      "ms": 30500,
+      "face": {
+        "x": 306,
+        "y": 746,
+        "w": 444,
+        "h": 444
+      }
+    },
+    {
+      "ms": 31000,
+      "face": {
+        "x": 282,
+        "y": 750,
+        "w": 462,
+        "h": 462
+      }
+    },
+    {
+      "ms": 31500,
+      "face": {
+        "x": 228,
+        "y": 626,
+        "w": 574,
+        "h": 574
+      }
+    },
+    {
+      "ms": 32000,
+      "face": {
+        "x": 310,
+        "y": 634,
+        "w": 518,
+        "h": 518
+      }
+    }
+  ],
+  "captions": [
+    {
+      "text": "You",
+      "startMs": 130,
+      "endMs": 210,
+      "timestampMs": 220,
+      "confidence": 0.871417
+    },
+    {
+      "text": "can",
+      "startMs": 210,
+      "endMs": 430,
+      "timestampMs": 380,
+      "confidence": 0.997661
+    },
+    {
+      "text": "be",
+      "startMs": 430,
+      "endMs": 560,
+      "timestampMs": 540,
+      "confidence": 0.998609
+    },
+    {
+      "text": "great",
+      "startMs": 560,
+      "endMs": 930,
+      "timestampMs": 880,
+      "confidence": 0.996174
+    },
+    {
+      "text": "at",
+      "startMs": 930,
+      "endMs": 1200,
+      "timestampMs": 1100,
+      "confidence": 0.996071
+    },
+    {
+      "text": "creating",
+      "startMs": 1200,
+      "endMs": 1620,
+      "timestampMs": 1560,
+      "confidence": 0.983963
+    },
+    {
+      "text": "content",
+      "startMs": 1620,
+      "endMs": 2150,
+      "timestampMs": 2060,
+      "confidence": 0.993597
+    },
+    {
+      "text": "and",
+      "startMs": 2150,
+      "endMs": 2420,
+      "timestampMs": 2380,
+      "confidence": 0.904663
+    },
+    {
+      "text": "still",
+      "startMs": 2420,
+      "endMs": 2750,
+      "timestampMs": 2740,
+      "confidence": 0.983811
+    },
+    {
+      "text": "hate",
+      "startMs": 2750,
+      "endMs": 3060,
+      "timestampMs": 3080,
+      "confidence": 0.990424
+    },
+    {
+      "text": "what",
+      "startMs": 3060,
+      "endMs": 3350,
+      "timestampMs": 3360,
+      "confidence": 0.979215
+    },
+    {
+      "text": "it",
+      "startMs": 3350,
+      "endMs": 3560,
+      "timestampMs": 3580,
+      "confidence": 0.991692
+    },
+    {
+      "text": "takes",
+      "startMs": 3560,
+      "endMs": 3840,
+      "timestampMs": 3820,
+      "confidence": 0.992014
+    },
+    {
+      "text": "to",
+      "startMs": 3840,
+      "endMs": 3990,
+      "timestampMs": 4060,
+      "confidence": 0.991592
+    },
+    {
+      "text": "stay",
+      "startMs": 3990,
+      "endMs": 4300,
+      "timestampMs": 4400,
+      "confidence": 0.995313
+    },
+    {
+      "text": "consistent.",
+      "startMs": 4300,
+      "endMs": 5260,
+      "timestampMs": 5040,
+      "confidence": 0.873281
+    },
+    {
+      "text": "You",
+      "startMs": 5260,
+      "endMs": 5570,
+      "timestampMs": 5440,
+      "confidence": 0.990346
+    },
+    {
+      "text": "find",
+      "startMs": 5570,
+      "endMs": 5990,
+      "timestampMs": 5760,
+      "confidence": 0.984046
+    },
+    {
+      "text": "an",
+      "startMs": 5990,
+      "endMs": 6200,
+      "timestampMs": 6000,
+      "confidence": 0.992453
+    },
+    {
+      "text": "idea,",
+      "startMs": 6200,
+      "endMs": 6800,
+      "timestampMs": 6400,
+      "confidence": 0.755086
+    },
+    {
+      "text": "you",
+      "startMs": 6800,
+      "endMs": 7070,
+      "timestampMs": 6900,
+      "confidence": 0.92998
+    },
+    {
+      "text": "film",
+      "startMs": 7070,
+      "endMs": 7350,
+      "timestampMs": 7280,
+      "confidence": 0.997364
+    },
+    {
+      "text": "it,",
+      "startMs": 7350,
+      "endMs": 7840,
+      "timestampMs": 7680,
+      "confidence": 0.966523
+    },
+    {
+      "text": "you",
+      "startMs": 7840,
+      "endMs": 8040,
+      "timestampMs": 8040,
+      "confidence": 0.948361
+    },
+    {
+      "text": "post",
+      "startMs": 8040,
+      "endMs": 8300,
+      "timestampMs": 8360,
+      "confidence": 0.995737
+    },
+    {
+      "text": "it,",
+      "startMs": 8300,
+      "endMs": 8860,
+      "timestampMs": 8760,
+      "confidence": 0.961742
+    },
+    {
+      "text": "you",
+      "startMs": 8860,
+      "endMs": 9060,
+      "timestampMs": 9000,
+      "confidence": 0.934108
+    },
+    {
+      "text": "reply",
+      "startMs": 9060,
+      "endMs": 9580,
+      "timestampMs": 9400,
+      "confidence": 0.997653
+    },
+    {
+      "text": "to",
+      "startMs": 9580,
+      "endMs": 9660,
+      "timestampMs": 9700,
+      "confidence": 0.996797
+    },
+    {
+      "text": "everyone,",
+      "startMs": 9660,
+      "endMs": 10450,
+      "timestampMs": 10200,
+      "confidence": 0.906103
+    },
+    {
+      "text": "you",
+      "startMs": 10450,
+      "endMs": 10640,
+      "timestampMs": 10640,
+      "confidence": 0.706126
+    },
+    {
+      "text": "check",
+      "startMs": 10640,
+      "endMs": 10800,
+      "timestampMs": 10860,
+      "confidence": 0.993157
+    },
+    {
+      "text": "your",
+      "startMs": 10800,
+      "endMs": 11000,
+      "timestampMs": 11140,
+      "confidence": 0.983374
+    },
+    {
+      "text": "numbers",
+      "startMs": 11000,
+      "endMs": 11660,
+      "timestampMs": 11520,
+      "confidence": 0.968306
+    },
+    {
+      "text": "and",
+      "startMs": 11660,
+      "endMs": 11900,
+      "timestampMs": 11960,
+      "confidence": 0.9569
+    },
+    {
+      "text": "tomorrow",
+      "startMs": 11900,
+      "endMs": 12540,
+      "timestampMs": 12500,
+      "confidence": 0.990819
+    },
+    {
+      "text": "you",
+      "startMs": 12540,
+      "endMs": 12780,
+      "timestampMs": 12840,
+      "confidence": 0.922699
+    },
+    {
+      "text": "have",
+      "startMs": 12780,
+      "endMs": 13170,
+      "timestampMs": 13040,
+      "confidence": 0.987031
+    },
+    {
+      "text": "to",
+      "startMs": 13170,
+      "endMs": 13260,
+      "timestampMs": 13260,
+      "confidence": 0.995816
+    },
+    {
+      "text": "do",
+      "startMs": 13260,
+      "endMs": 13420,
+      "timestampMs": 13420,
+      "confidence": 0.995927
+    },
+    {
+      "text": "the",
+      "startMs": 13420,
+      "endMs": 13660,
+      "timestampMs": 13640,
+      "confidence": 0.99324
+    },
+    {
+      "text": "same",
+      "startMs": 13660,
+      "endMs": 14040,
+      "timestampMs": 13900,
+      "confidence": 0.99947
+    },
+    {
+      "text": "thing",
+      "startMs": 14040,
+      "endMs": 14380,
+      "timestampMs": 14280,
+      "confidence": 0.982662
+    },
+    {
+      "text": "again.",
+      "startMs": 14380,
+      "endMs": 14860,
+      "timestampMs": 14660,
+      "confidence": 0.887595
+    },
+    {
+      "text": "That's",
+      "startMs": 14860,
+      "endMs": 15260,
+      "timestampMs": 15080,
+      "confidence": 0.950012
+    },
+    {
+      "text": "why",
+      "startMs": 15260,
+      "endMs": 15460,
+      "timestampMs": 15300,
+      "confidence": 0.993983
+    },
+    {
+      "text": "I",
+      "startMs": 15460,
+      "endMs": 15540,
+      "timestampMs": 15520,
+      "confidence": 0.974981
+    },
+    {
+      "text": "built",
+      "startMs": 15540,
+      "endMs": 15850,
+      "timestampMs": 15760,
+      "confidence": 0.939779
+    },
+    {
+      "text": "Mysocial.",
+      "startMs": 15850,
+      "endMs": 16620,
+      "timestampMs": 16040,
+      "confidence": 0.844877
+    },
+    {
+      "text": "You",
+      "startMs": 16620,
+      "endMs": 16790,
+      "timestampMs": 16820,
+      "confidence": 0.993995
+    },
+    {
+      "text": "can",
+      "startMs": 16790,
+      "endMs": 16970,
+      "timestampMs": 17000,
+      "confidence": 0.997554
+    },
+    {
+      "text": "connect",
+      "startMs": 16970,
+      "endMs": 17360,
+      "timestampMs": 17220,
+      "confidence": 0.998868
+    },
+    {
+      "text": "your",
+      "startMs": 17360,
+      "endMs": 17590,
+      "timestampMs": 17440,
+      "confidence": 0.974855
+    },
+    {
+      "text": "social",
+      "startMs": 17590,
+      "endMs": 17930,
+      "timestampMs": 17740,
+      "confidence": 0.991543
+    },
+    {
+      "text": "media",
+      "startMs": 17930,
+      "endMs": 18210,
+      "timestampMs": 18060,
+      "confidence": 0.993532
+    },
+    {
+      "text": "accounts,",
+      "startMs": 18210,
+      "endMs": 18800,
+      "timestampMs": 18580,
+      "confidence": 0.596554
+    },
+    {
+      "text": "it",
+      "startMs": 18800,
+      "endMs": 18930,
+      "timestampMs": 18920,
+      "confidence": 0.903656
+    },
+    {
+      "text": "helps",
+      "startMs": 18930,
+      "endMs": 19190,
+      "timestampMs": 19180,
+      "confidence": 0.996953
+    },
+    {
+      "text": "you",
+      "startMs": 19190,
+      "endMs": 19310,
+      "timestampMs": 19360,
+      "confidence": 0.993828
+    },
+    {
+      "text": "understand",
+      "startMs": 19310,
+      "endMs": 19860,
+      "timestampMs": 19840,
+      "confidence": 0.98325
+    },
+    {
+      "text": "what",
+      "startMs": 19860,
+      "endMs": 20210,
+      "timestampMs": 20120,
+      "confidence": 0.984726
+    },
+    {
+      "text": "worked,",
+      "startMs": 20210,
+      "endMs": 20760,
+      "timestampMs": 20560,
+      "confidence": 0.826929
+    },
+    {
+      "text": "what",
+      "startMs": 20760,
+      "endMs": 21080,
+      "timestampMs": 21020,
+      "confidence": 0.984327
+    },
+    {
+      "text": "your",
+      "startMs": 21080,
+      "endMs": 21260,
+      "timestampMs": 21240,
+      "confidence": 0.988014
+    },
+    {
+      "text": "audience",
+      "startMs": 21260,
+      "endMs": 21760,
+      "timestampMs": 21540,
+      "confidence": 0.998464
+    },
+    {
+      "text": "actually",
+      "startMs": 21760,
+      "endMs": 22260,
+      "timestampMs": 22040,
+      "confidence": 0.993513
+    },
+    {
+      "text": "cares",
+      "startMs": 22260,
+      "endMs": 22570,
+      "timestampMs": 22280,
+      "confidence": 0.992865
+    },
+    {
+      "text": "about",
+      "startMs": 22570,
+      "endMs": 23050,
+      "timestampMs": 22720,
+      "confidence": 0.998647
+    },
+    {
+      "text": "and",
+      "startMs": 23050,
+      "endMs": 23190,
+      "timestampMs": 23160,
+      "confidence": 0.678927
+    },
+    {
+      "text": "what",
+      "startMs": 23190,
+      "endMs": 23550,
+      "timestampMs": 23360,
+      "confidence": 0.996018
+    },
+    {
+      "text": "to",
+      "startMs": 23550,
+      "endMs": 23720,
+      "timestampMs": 23540,
+      "confidence": 0.994769
+    },
+    {
+      "text": "make",
+      "startMs": 23720,
+      "endMs": 24090,
+      "timestampMs": 23840,
+      "confidence": 0.996185
+    },
+    {
+      "text": "next.",
+      "startMs": 24090,
+      "endMs": 24500,
+      "timestampMs": 24380,
+      "confidence": 0.982924
+    },
+    {
+      "text": "Search",
+      "startMs": 24610,
+      "endMs": 24990,
+      "timestampMs": 24980,
+      "confidence": 0.977924
+    },
+    {
+      "text": "Mysocial",
+      "startMs": 24990,
+      "endMs": 25600,
+      "timestampMs": 25240,
+      "confidence": 0.9727
+    },
+    {
+      "text": "on",
+      "startMs": 25600,
+      "endMs": 25740,
+      "timestampMs": 25960,
+      "confidence": 0.965386
+    },
+    {
+      "text": "the",
+      "startMs": 25740,
+      "endMs": 25970,
+      "timestampMs": 26120,
+      "confidence": 0.990898
+    },
+    {
+      "text": "App",
+      "startMs": 25970,
+      "endMs": 26200,
+      "timestampMs": 26300,
+      "confidence": 0.43027
+    },
+    {
+      "text": "Store,",
+      "startMs": 26200,
+      "endMs": 27090,
+      "timestampMs": 26680,
+      "confidence": 0.938469
+    },
+    {
+      "text": "connect",
+      "startMs": 27090,
+      "endMs": 27290,
+      "timestampMs": 27440,
+      "confidence": 0.997278
+    },
+    {
+      "text": "your",
+      "startMs": 27290,
+      "endMs": 27600,
+      "timestampMs": 27700,
+      "confidence": 0.992154
+    },
+    {
+      "text": "social",
+      "startMs": 27600,
+      "endMs": 28070,
+      "timestampMs": 28040,
+      "confidence": 0.998287
+    },
+    {
+      "text": "media",
+      "startMs": 28070,
+      "endMs": 28460,
+      "timestampMs": 28400,
+      "confidence": 0.990826
+    },
+    {
+      "text": "accounts",
+      "startMs": 28460,
+      "endMs": 29090,
+      "timestampMs": 28940,
+      "confidence": 0.991938
+    },
+    {
+      "text": "and",
+      "startMs": 29090,
+      "endMs": 29320,
+      "timestampMs": 29260,
+      "confidence": 0.865434
+    },
+    {
+      "text": "stop",
+      "startMs": 29320,
+      "endMs": 29630,
+      "timestampMs": 29760,
+      "confidence": 0.973454
+    },
+    {
+      "text": "starting",
+      "startMs": 29630,
+      "endMs": 30400,
+      "timestampMs": 30420,
+      "confidence": 0.982752
+    },
+    {
+      "text": "from",
+      "startMs": 30400,
+      "endMs": 30790,
+      "timestampMs": 30780,
+      "confidence": 0.997927
+    },
+    {
+      "text": "zero",
+      "startMs": 30790,
+      "endMs": 31180,
+      "timestampMs": 31220,
+      "confidence": 0.928904
+    },
+    {
+      "text": "every",
+      "startMs": 31180,
+      "endMs": 31670,
+      "timestampMs": 31860,
+      "confidence": 0.954254
+    },
+    {
+      "text": "morning.",
+      "startMs": 31670,
+      "endMs": 32400,
+      "timestampMs": 32320,
+      "confidence": 0.66832
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "lines": [
+    { "text": "If you're a content creator and you have no idea what to post right now, let me show you something.", "pick": 4, "takes": [
+      { "fromMs": 60, "toMs": 3160, "note": "false start" },
+      { "fromMs": 2570, "toMs": 9930 },
+      { "fromMs": 9110, "toMs": 16250 },
+      { "fromMs": 15560, "toMs": 26210 },
+      { "fromMs": 24370, "toMs": 33140, "note": "one breath" },
+      { "fromMs": 33510, "toMs": 40050 },
+      { "fromMs": 40050, "toMs": 47800 },
+      { "fromMs": 46500, "toMs": 54740 },
+      { "fromMs": 53780, "toMs": 59560, "note": "first half only, then a sneeze" },
+      { "fromMs": 60350, "toMs": 67130, "note": "pickup from and you have" },
+      { "fromMs": 66910, "toMs": 70560, "note": "pickup, let me show you something" }
+    ] },
+    { "text": "Open Claude with Mysocial connected and say,", "pick": 2, "takes": [
+      { "fromMs": 68920, "toMs": 72040, "note": "false start" },
+      { "fromMs": 72040, "toMs": 75900 },
+      { "fromMs": 75510, "toMs": 81710 }
+    ] },
+    { "text": "find creators in my niche", "pick": 1, "takes": [
+      { "fromMs": 79290, "toMs": 84190 },
+      { "fromMs": 87410, "toMs": 90520 }
+    ] },
+    { "text": "and show me the videos that performed above their usual views.", "pick": 7, "takes": [
+      { "fromMs": 84190, "toMs": 87990, "note": "stops at above" },
+      { "fromMs": 90300, "toMs": 95280 },
+      { "fromMs": 94980, "toMs": 100890, "note": "stops at above" },
+      { "fromMs": 99290, "toMs": 106120 },
+      { "fromMs": 105390, "toMs": 110860 },
+      { "fromMs": 110310, "toMs": 113390, "note": "false start" },
+      { "fromMs": 112830, "toMs": 116790, "note": "stops at performed" },
+      { "fromMs": 116120, "toMs": 123200 }
+    ] },
+    { "text": "Pick one that fits your audience.", "pick": 2, "takes": [
+      { "fromMs": 123610, "toMs": 125560, "note": "false start" },
+      { "fromMs": 125290, "toMs": 126600, "note": "false start" },
+      { "fromMs": 126400, "toMs": 129490 },
+      { "fromMs": 129210, "toMs": 132130 }
+    ] },
+    { "text": "And then ask:", "pick": 0, "takes": [
+      { "fromMs": 131880, "toMs": 134340 }
+    ] },
+    { "text": "read the transcript and the comments.", "pick": 3, "takes": [
+      { "fromMs": 133340, "toMs": 137290 },
+      { "fromMs": 137030, "toMs": 140520 },
+      { "fromMs": 139960, "toMs": 145090 },
+      { "fromMs": 143330, "toMs": 148830 }
+    ] },
+    { "text": "What are people responding to,", "pick": 2, "takes": [
+      { "fromMs": 147860, "toMs": 150350, "note": "false start" },
+      { "fromMs": 150050, "toMs": 153170 },
+      { "fromMs": 152840, "toMs": 156140 }
+    ] },
+    { "text": "and what questions are they still asking?", "pick": 2, "takes": [
+      { "fromMs": 155570, "toMs": 159770 },
+      { "fromMs": 159320, "toMs": 161420, "note": "false start" },
+      { "fromMs": 161420, "toMs": 165740 }
+    ] },
+    { "text": "Now you have a starting point.", "pick": 1, "takes": [
+      { "fromMs": 166000, "toMs": 168810 },
+      { "fromMs": 168500, "toMs": 172640 }
+    ] },
+    { "text": "Ask Claude to turn it into your own script", "pick": 2, "takes": [
+      { "fromMs": 171120, "toMs": 176210, "note": "false starts" },
+      { "fromMs": 175600, "toMs": 180230 },
+      { "fromMs": 183070, "toMs": 188500 }
+    ] },
+    { "text": "using your experience and your voice,", "pick": 2, "takes": [
+      { "fromMs": 179900, "toMs": 185030 },
+      { "fromMs": 188500, "toMs": 192020 },
+      { "fromMs": 191690, "toMs": 195590, "note": "pickup" }
+    ] },
+    { "text": "and save the idea in Mysocial.", "pick": 0, "takes": [
+      { "fromMs": 195400, "toMs": 200230 }
+    ] },
+    { "text": "Next time you sit down to record,", "pick": 0, "takes": [
+      { "fromMs": 198750, "toMs": 202630 }
+    ] },
+    { "text": "open your saved ideas directly from the mobile phone or the web app.", "pick": 3, "takes": [
+      { "fromMs": 202630, "toMs": 207430, "note": "from the website" },
+      { "fromMs": 206210, "toMs": 212310, "note": "stops at directly" },
+      { "fromMs": 209840, "toMs": 216940, "note": "from the phone" },
+      { "fromMs": 215670, "toMs": 223420, "note": "mobile phone or the web app" }
+    ] },
+    { "text": "Try it through the link in our bio.", "pick": 2, "takes": [
+      { "fromMs": 221890, "toMs": 224720, "note": "false start" },
+      { "fromMs": 224400, "toMs": 227760 },
+      { "fromMs": 227420, "toMs": 230730 },
+      { "fromMs": 231450, "toMs": 235110 }
+    ] },
+    { "text": "Comment Mysocial and I'll send you access.", "pick": 1, "takes": [
+      { "fromMs": 237330, "toMs": 242430 },
+      { "fromMs": 240470, "toMs": 247340 }
+    ] }
+  ]
+}

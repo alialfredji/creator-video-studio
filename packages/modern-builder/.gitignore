@@ -1,0 +1,12 @@
+node_modules/
+.scaffold/
+.DS_Store
+out/
+build/
+.env*
+*.log
+!public/audio/*.wav
+# Licensed portrait soundtrack is fetched by setup, not redistributed as stock.
+public/audio/source/
+public/audio/sketch-score.wav
+public/audio/blue-score.wav

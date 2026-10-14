@@ -1,0 +1,110 @@
+[
+  {
+    "composition": "Home-Performance-Desktop",
+    "video": "desktop.mp4",
+    "poster": "desktop-poster.jpg",
+    "bytes": 98298,
+    "width": 1200,
+    "height": 900,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "fps": 30,
+    "frames": 270,
+    "durationSeconds": 9,
+    "audioStreams": 0,
+    "fastStart": true,
+    "posterFrame": 150,
+    "sourceLoop": {
+      "meanAbsoluteChannelDifference": 0,
+      "maxChannelDifference": 0,
+      "changedChannelFraction": 0
+    },
+    "decodedLoop": {
+      "meanAbsoluteChannelDifference": 0.441272,
+      "maxChannelDifference": 62,
+      "changedChannelFraction": 0.197914
+    },
+    "checks": "pass"
+  },
+  {
+    "composition": "Home-Performance-Mobile",
+    "video": "mobile.mp4",
+    "poster": "mobile-poster.jpg",
+    "bytes": 95713,
+    "width": 900,
+    "height": 900,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "fps": 30,
+    "frames": 270,
+    "durationSeconds": 9,
+    "audioStreams": 0,
+    "fastStart": true,
+    "posterFrame": 150,
+    "sourceLoop": {
+      "meanAbsoluteChannelDifference": 0,
+      "maxChannelDifference": 0,
+      "changedChannelFraction": 0
+    },
+    "decodedLoop": {
+      "meanAbsoluteChannelDifference": 0.572711,
+      "maxChannelDifference": 79,
+      "changedChannelFraction": 0.235108
+    },
+    "checks": "pass"
+  },
+  {
+    "composition": "Home-Audience-Desktop",
+    "video": "desktop.mp4",
+    "poster": "desktop-poster.jpg",
+    "bytes": 164153,
+    "width": 1200,
+    "height": 900,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "fps": 30,
+    "frames": 270,
+    "durationSeconds": 9,
+    "audioStreams": 0,
+    "fastStart": true,
+    "posterFrame": 150,
+    "sourceLoop": {
+      "meanAbsoluteChannelDifference": 0,
+      "maxChannelDifference": 0,
+      "changedChannelFraction": 0
+    },
+    "decodedLoop": {
+      "meanAbsoluteChannelDifference": 0.580651,
+      "maxChannelDifference": 69,
+      "changedChannelFraction": 0.209386
+    },
+    "checks": "pass"
+  },
+  {
+    "composition": "Home-Audience-Mobile",
+    "video": "mobile.mp4",
+    "poster": "mobile-poster.jpg",
+    "bytes": 159345,
+    "width": 900,
+    "height": 900,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "fps": 30,
+    "frames": 270,
+    "durationSeconds": 9,
+    "audioStreams": 0,
+    "fastStart": true,
+    "posterFrame": 150,
+    "sourceLoop": {
+      "meanAbsoluteChannelDifference": 0,
+      "maxChannelDifference": 0,
+      "changedChannelFraction": 0
+    },
+    "decodedLoop": {
+      "meanAbsoluteChannelDifference": 0.824219,
+      "maxChannelDifference": 60,
+      "changedChannelFraction": 0.276359
+    },
+    "checks": "pass"
+  }
+]

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Set Up Video Guidelines"
+  short_description: "Turn brand answers into reusable video guidelines"
+  default_prompt: "Use $setup-video-guidelines to set up this product and its video workflow."

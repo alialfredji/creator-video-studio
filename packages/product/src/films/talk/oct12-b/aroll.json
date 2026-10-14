@@ -1,0 +1,276 @@
+{
+ "source": "IMG_8581.MOV",
+ "lines": [
+  {
+   "text": "This is how you turn Claude into a social media machine.",
+   "pick": 3,
+   "takes": [
+    {
+     "fromMs": 180,
+     "toMs": 5600
+    },
+    {
+     "fromMs": 4900,
+     "toMs": 10090
+    },
+    {
+     "fromMs": 10400,
+     "toMs": 14970
+    },
+    {
+     "fromMs": 14310,
+     "toMs": 19620
+    },
+    {
+     "fromMs": 18770,
+     "toMs": 24650
+    }
+   ]
+  },
+  {
+   "text": "First, connect Mysocial MCP.",
+   "pick": 0,
+   "takes": [
+    {
+     "fromMs": 23370,
+     "toMs": 30490
+    }
+   ]
+  },
+  {
+   "text": "Now give Claude a video from your niche and ask it to break it down.",
+   "pick": 1,
+   "takes": [
+    {
+     "fromMs": 35270,
+     "toMs": 42740,
+     "note": "pause after niche"
+    },
+    {
+     "fromMs": 46410,
+     "toMs": 55240
+    }
+   ]
+  },
+  {
+   "text": "Here's the transcript. Here are the comments.",
+   "pick": 0,
+   "takes": [
+    {
+     "fromMs": 51960,
+     "toMs": 61190,
+     "note": "restart cut",
+     "skip": [
+      [
+       55200,
+       55935
+      ]
+     ]
+    },
+    {
+     "fromMs": 59910,
+     "toMs": 71550,
+     "note": "You get back the transcript"
+    },
+    {
+     "fromMs": 107280,
+     "toMs": 111190,
+     "note": "Here is the comments"
+    }
+   ]
+  },
+  {
+   "text": "And here is how it performed compared to that creator's usual posts.",
+   "pause": 150,
+   "pick": 1,
+   "takes": [
+    {
+     "fromMs": 73680,
+     "toMs": 83770
+    },
+    {
+     "fromMs": 94770,
+     "toMs": 100360
+    },
+    {
+     "fromMs": 100070,
+     "toMs": 105690
+    },
+    {
+     "fromMs": 116140,
+     "toMs": 125360
+    }
+   ]
+  },
+  {
+   "text": "Then ask",
+   "pick": 0,
+   "takes": [
+    {
+     "fromMs": 121640,
+     "toMs": 126680
+    },
+    {
+     "fromMs": 126260,
+     "toMs": 129530
+    },
+    {
+     "fromMs": 141760,
+     "toMs": 146260
+    }
+   ]
+  },
+  {
+   "text": "What can I learn from this?",
+   "pick": 3,
+   "takes": [
+    {
+     "fromMs": 127650,
+     "toMs": 132100,
+     "note": "from it"
+    },
+    {
+     "fromMs": 131350,
+     "toMs": 135120
+    },
+    {
+     "fromMs": 134070,
+     "toMs": 139360
+    },
+    {
+     "fromMs": 144470,
+     "toMs": 148510
+    },
+    {
+     "fromMs": 148230,
+     "toMs": 151010
+    },
+    {
+     "fromMs": 150510,
+     "toMs": 153820
+    }
+   ]
+  },
+  {
+   "text": "And how would I make my own version?",
+   "pause": 120,
+   "pick": 1,
+   "takes": [
+    {
+     "fromMs": 137080,
+     "toMs": 143520
+    },
+    {
+     "fromMs": 155110,
+     "toMs": 163160
+    }
+   ]
+  },
+  {
+   "text": "Give it your audience, your product and your voice.",
+   "pick": 0,
+   "takes": [
+    {
+     "fromMs": 166320,
+     "toMs": 173690
+    }
+   ]
+  },
+  {
+   "text": "It can turn that research into a script and save the idea in Mysocial.",
+   "pick": 1,
+   "takes": [
+    {
+     "fromMs": 177540,
+     "toMs": 184610
+    },
+    {
+     "fromMs": 188270,
+     "toMs": 197710,
+     "note": "save that idea"
+    }
+   ]
+  },
+  {
+   "text": "Both on the web app and on the mobile app.",
+   "pause": 90,
+   "pick": 2,
+   "takes": [
+    {
+     "fromMs": 197950,
+     "toMs": 202420,
+     "note": "on your phone and desktop"
+    },
+    {
+     "fromMs": 219190,
+     "toMs": 225930,
+     "note": "web app and mobile phone"
+    },
+    {
+     "fromMs": 228490,
+     "toMs": 233190
+    }
+   ]
+  },
+  {
+   "text": "In your shared idea library.",
+   "pause": 80,
+   "pick": 5,
+   "takes": [
+    {
+     "fromMs": 202240,
+     "toMs": 204840,
+     "note": "shared notes app"
+    },
+    {
+     "fromMs": 204480,
+     "toMs": 207540,
+     "note": "shared content library"
+    },
+    {
+     "fromMs": 207140,
+     "toMs": 211030,
+     "note": "shared content ideas library"
+    },
+    {
+     "fromMs": 210390,
+     "toMs": 214820,
+     "note": "shared content ideas library"
+    },
+    {
+     "fromMs": 213980,
+     "toMs": 218050,
+     "note": "Like your shared idea library"
+    },
+    {
+     "fromMs": 231790,
+     "toMs": 239180
+    }
+   ]
+  },
+  {
+   "text": "If you want to try it, start with Mysocial from the link in our bio.",
+   "pick": 3,
+   "takes": [
+    {
+     "fromMs": 246670,
+     "toMs": 251700,
+     "note": "short - no link in bio"
+    },
+    {
+     "fromMs": 251470,
+     "toMs": 257510,
+     "note": "through the link"
+    },
+    {
+     "fromMs": 256190,
+     "toMs": 262350
+    },
+    {
+     "fromMs": 264070,
+     "toMs": 269140
+    }
+   ]
+  }
+ ]
+}

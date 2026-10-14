@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Video"
+  short_description: "Create branded product videos with Remotion"
+  default_prompt: "Use $product-video to create a video for the product in this project."

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "example": true,
+  "id": "avatar-actions",
+  "title": "Builder character — six-action preview",
+  "mode": "modern-builder",
+  "format": "wide",
+  "composition": "AvatarActions"
+}
