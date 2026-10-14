@@ -16,4 +16,3 @@ Preserved authored composition from the Modern Builder source repository. Read t
 - Format and readable timing
 - Voice, music or intentional silence
 - Preview notes and final approval
-

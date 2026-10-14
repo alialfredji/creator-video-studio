@@ -16,4 +16,3 @@ This is a template, not a finished recording. Supply your own video, set its exa
 - Format and readable timing
 - Voice, music or intentional silence
 - Preview notes and final approval
-

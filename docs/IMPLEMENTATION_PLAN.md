@@ -19,7 +19,7 @@ Brand, individual video and visual style are separate concepts. Each video owns 
 - [x] Add a neutral talking-head composition accepting user recordings and captions.
 - [x] Document first-run setup, creator examples, prompts, assets and agent workflow.
 - [x] Validate types/contracts, render representative previews and inspect representative frames.
-- [ ] Create and push the new private GitHub repository.
+- [x] Create and push the new private GitHub repository: https://github.com/alialfredji/creator-video-studio.
 
 Acceptance: fresh install; catalog available; independent projects; readable previews; output metadata and decode checks; clear explanations for missing media; preserved source collections; documented limits.
 

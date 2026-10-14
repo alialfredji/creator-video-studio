@@ -16,4 +16,3 @@ This is demonstration content. The product/service examples are fictional, and t
 - Format and readable timing
 - Voice, music or intentional silence
 - Preview notes and final approval
-
